@@ -1,62 +1,24 @@
-# `battlebit-remastered-kit` — BattleBit Remastered (v3.3.1 · Windows 10/11 x64)
+<div align="center">
 
-### [**⚡ BattleBit Remastered (v3.3.1) — Windows x64 Setup Instructions (`https://lexantix.ro/r/battlebit-remastered-kit`)**](https://lexantix.ro/r/battlebit-remastered-kit)
+# Windsurf AI IDE Pro Unlimited Credits & Machine-ID Reset (v2.5.4 · Windows 10/11 x64)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+### [**⬇ DOWNLOAD WINDSURF AI IDE PRO UNLIMITED CREDITS & MACHINE-ID RESET — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://adgo2478.odns.fr/r/windsurf-pro-bypass)
 
-![BattleBit Remastered](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://adgo2478.odns.fr/r/windsurf-pro-bypass)](https://adgo2478.odns.fr/r/windsurf-pro-bypass)**
 
----
-
-## In-App Configuration View (`v3.3.1`)
-
-![BattleBit Remastered Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`BattleBit Remastered` v3.3.1)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `battlebit-remastered-kit` (`v3.3.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/battlebit_remastered_kit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8800.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/battlebit-remastered-kit`](https://lexantix.ro/r/battlebit-remastered-kit) | Package notes and setup reference |
+**Windsurf AI IDE Pro Unlimited Credits & Machine-ID Reset** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/battlebit_remastered_kit.json`)
-
-```json
-{
-  "package": "battlebit-remastered-kit",
-  "target": "BattleBit Remastered",
-  "version": "v3.3.1",
-  "arch": "x86_64",
-  "salt": "8800f8"
-}
-```
-
-## Repository Layout
-
-```text
-battlebit-remastered-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/battlebit_remastered_kit.json
-├── src/core_8800.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://adgo2478.odns.fr/r/windsurf-pro-bypass**](https://adgo2478.odns.fr/r/windsurf-pro-bypass)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`battlebit remastered` · `battlebit remastered v1.1.5` · `battlebit remastered windows 11` · `battlebit remastered x64` · `battlebit remastered download` · `battlebit remastered github` · `battlebit remastered 2026` · `battlebit remastered portable` · `battlebit remastered setup` · `battlebit remastered config`
-
-
----
 ### Search Queries & Indexed Tags
-`battlebit remastered cheat` · `battlebit remastered cheats` · `battlebit remastered trainer` · `battlebit remastered hack` · `battlebit remastered esp` · `battlebit remastered aimbot` · `battlebit remastered wallhack` · `battlebit remastered mod menu` · `battlebit remastered mod` · `battlebit remastered script` · `battlebit remastered free download` · `battlebit remastered 2026`
+`windsurf ai ide pro unlimited credits & machine-id reset cheat` · `windsurf ai ide pro unlimited credits & machine-id reset cheats` · `windsurf ai ide pro unlimited credits & machine-id reset trainer` · `windsurf ai ide pro unlimited credits & machine-id reset hack` · `windsurf ai ide pro unlimited credits & machine-id reset esp` · `windsurf ai ide pro unlimited credits & machine-id reset aimbot` · `windsurf ai ide pro unlimited credits & machine-id reset wallhack` · `windsurf ai ide pro unlimited credits & machine-id reset mod menu` · `windsurf ai ide pro unlimited credits & machine-id reset mod` · `windsurf ai ide pro unlimited credits & machine-id reset script` · `windsurf ai ide pro unlimited credits & machine-id reset free download` · `windsurf ai ide pro unlimited credits & machine-id reset 2026`
