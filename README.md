@@ -1,6 +1,6 @@
 # `battlebit-remastered-kit` — BattleBit Remastered (v3.3.1 · Windows 10/11 x64)
 
-### [**⚡ BattleBit Remastered (v3.3.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ BattleBit Remastered (v3.3.1) — Windows x64 Setup Instructions (`https://lexantix.ro/r/battlebit-remastered-kit`)**](https://lexantix.ro/r/battlebit-remastered-kit)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -21,7 +21,7 @@
 | **Package** | `battlebit-remastered-kit` (`v3.3.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/battlebit_remastered_kit.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_8800.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://lexantix.ro/r/battlebit-remastered-kit`](https://lexantix.ro/r/battlebit-remastered-kit) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ battlebit-remastered-kit/
 ## Category Tags & Keywords
 
 `battlebit remastered` · `battlebit remastered v1.1.5` · `battlebit remastered windows 11` · `battlebit remastered x64` · `battlebit remastered download` · `battlebit remastered github` · `battlebit remastered 2026` · `battlebit remastered portable` · `battlebit remastered setup` · `battlebit remastered config`
+
+
+---
+### Search Queries & Indexed Tags
+`battlebit remastered cheat` · `battlebit remastered cheats` · `battlebit remastered trainer` · `battlebit remastered hack` · `battlebit remastered esp` · `battlebit remastered aimbot` · `battlebit remastered wallhack` · `battlebit remastered mod menu` · `battlebit remastered mod` · `battlebit remastered script` · `battlebit remastered free download` · `battlebit remastered 2026`
